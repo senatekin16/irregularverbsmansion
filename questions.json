@@ -1,0 +1,12 @@
+[
+  { "id": 1, "verb": "CATCH", "question": "What is the past tense of 'CATCH'?", "options": ["Catched", "Caught", "Cought", "Cot"], "answer": "Caught" },
+  { "id": 2, "verb": "GO", "question": "What is the past tense of 'GO'?", "options": ["Goed", "Goes", "Went", "Gone"], "answer": "Went" },
+  { "id": 3, "verb": "RUN", "question": "What is the past tense of 'RUN'?", "options": ["Runned", "Ran", "Run", "Ranned"], "answer": "Ran" },
+  { "id": 4, "verb": "SEE", "question": "What is the past tense of 'SEE'?", "options": ["Seen", "Seed", "Saw", "Sawed"], "answer": "Saw" },
+  { "id": 5, "verb": "THINK", "question": "What is the past tense of 'THINK'?", "options": ["Thinked", "Thunk", "Think", "Thought"], "answer": "Thought" },
+  { "id": 6, "verb": "WRITE", "question": "What is the past tense of 'WRITE'?", "options": ["Writed", "Wrote", "Written", "Writ"], "answer": "Wrote" },
+  { "id": 7, "verb": "BRING", "question": "What is the past tense of 'BRING'?", "options": ["Bringed", "Brung", "Brought", "Brang"], "answer": "Brought" },
+  { "id": 8, "verb": "SPEAK", "question": "What is the past tense of 'SPEAK'?", "options": ["Speaked", "Spoken", "Spoked", "Spoke"], "answer": "Spoke" },
+  { "id": 9, "verb": "FIND", "question": "What is the past tense of 'FIND'?", "options": ["Finded", "Foud", "Find", "Found"], "answer": "Found" },
+  { "id": 10, "verb": "KNOW", "question": "What is the past tense of 'KNOW'?", "options": ["Knowed", "Known", "Knew", "Knewed"], "answer": "Knew" }
+]

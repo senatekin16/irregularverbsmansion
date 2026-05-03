@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Irregular Escape | English Verb Adventure</title>
+  <meta name="description" content="Escape the haunted mansion by mastering English irregular verbs! A pixel-art educational game." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fog Overlay (CSS animated) -->
+  <div class="fog-container" id="fogContainer">
+    <div class="fog-layer fog-1"></div>
+    <div class="fog-layer fog-2"></div>
+    <div class="fog-layer fog-3"></div>
+  </div>
+
+  <!-- ── START SCREEN ── -->
+  <div class="screen-overlay" id="startScreen">
+    <div class="screen-content">
+      <div class="game-logo">
+        <div class="logo-line1">THE IRREGULAR</div>
+        <div class="logo-line2">ESCAPE</div>
+      </div>
+      <p class="subtitle">Master English Irregular Verbs</p>
+      <div class="story-box">
+        You are trapped in a haunted mansion.<br />
+        A ghost is chasing you through the dark corridors.<br />
+        Answer grammar questions to escape!
+      </div>
+      <div class="rules-box">
+        <div class="rule">👟 10 obstacles block your path</div>
+        <div class="rule">💀 3 wrong answers → GHOST WINS</div>
+        <div class="rule">⚡ Correct answers → SPEED BOOST</div>
+        <div class="rule">⬆ SPACE / TAP to jump</div>
+      </div>
+      <button class="btn-primary" id="btnStart">▶ START GAME</button>
+    </div>
+  </div>
+
+  <!-- ── GAME CONTAINER ── -->
+  <div class="game-container" id="gameContainer" style="display:none">
+    <div class="hud">
+      <div class="hud-left">
+        <span id="obstacleCount">OBSTACLES: 0/10</span>
+      </div>
+      <div class="hud-center">
+        <span class="ghost-label">👻</span>
+        <div class="ghost-bar-bg"><div class="ghost-bar-fill" id="ghostBarFill"></div></div>
+      </div>
+      <div class="hud-right">
+        <span class="heart" id="h1">♥</span>
+        <span class="heart" id="h2">♥</span>
+        <span class="heart" id="h3">♥</span>
+      </div>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="800" height="400"></canvas>
+      <!-- Mobile jump button -->
+      <button class="btn-jump" id="btnJump" aria-label="Jump">⬆</button>
+    </div>
+
+    <!-- QUESTION MODAL -->
+    <div class="q-modal" id="qModal" style="display:none">
+      <div class="q-box">
+        <div class="q-header">
+          <span class="q-num" id="qNum">QUESTION 1 / 10</span>
+          <span class="q-ghost-warn">👻 GHOST APPROACHES!</span>
+        </div>
+        <div class="q-verb" id="qVerb">CATCH</div>
+        <div class="q-text" id="qText">What is the past tense?</div>
+        <div class="q-options" id="qOptions"></div>
+        <div class="q-feedback" id="qFeedback"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── GAME OVER SCREEN ── -->
+  <div class="screen-overlay" id="gameOverScreen" style="display:none">
+    <div class="screen-content gameover-content">
+      <div class="go-title">GAME OVER</div>
+      <div class="go-emoji">👻</div>
+      <div class="go-text">The ghost caught you!</div>
+      <div class="go-score" id="goScore"></div>
+      <button class="btn-primary" id="btnRestart">↺ TRY AGAIN</button>
+    </div>
+  </div>
+
+  <!-- ── VICTORY SCREEN ── -->
+  <div class="screen-overlay" id="victoryScreen" style="display:none">
+    <div class="screen-content victory-content">
+      <div class="vic-title">YOU ESCAPED!</div>
+      <div class="vic-emoji">🏃‍♀️💨🚪✨</div>
+      <div class="vic-text">You know your irregular verbs!</div>
+      <div class="vic-score" id="vicScore"></div>
+      <button class="btn-primary" id="btnPlayAgain">▶ PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
